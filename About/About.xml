@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>DBH Animal Inventory Drink Fix</name>
+  <author>Diablood</author>
+  <packageId>diablood.dbhanimalinventorydrinkfix</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modVersion>0.1.0</modVersion>
+  <description>
+Fixes a Dub's Bad Hygiene thirst issue where animals with an inventory can select a drink carried in their own inventory but cannot reach it, causing them to remain stuck while thirsty.
+
+When a non-tool-user animal is already carrying a DBH thirst-compatible drink in its inventory, this patch lets the vanilla ingest job move that drink to the animal's carry tracker and consume it normally.
+  </description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Dubwise.DubsBadHygiene</packageId>
+      <displayName>Dubs Bad Hygiene</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/836308268</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Dubwise.DubsBadHygiene</li>
+  </loadAfter>
+</ModMetaData>
