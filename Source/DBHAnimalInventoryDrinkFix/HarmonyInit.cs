@@ -10,8 +10,9 @@ namespace DBHAnimalInventoryDrinkFix
 
         static HarmonyInit()
         {
-            new Harmony(HarmonyId).PatchAll();
-            Log.Message("[DBH Animal Inventory Drink Fix] v0.1.0-dev loaded.");
+            var assembly = typeof(HarmonyInit).Assembly;
+            new Harmony(HarmonyId).PatchAll(assembly);
+            Log.Message($"[DBH Animal Inventory Drink Fix] v{assembly.GetName().Version.ToString(3)} loaded.");
         }
     }
 }

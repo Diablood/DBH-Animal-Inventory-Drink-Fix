@@ -5,8 +5,9 @@
   <packageId>diablood.dbhanimalinventorydrinkfix</packageId>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
-  <modVersion>0.1.0</modVersion>
+  <modVersion>0.2.0</modVersion>
   <description>
 Fixes a Dub's Bad Hygiene thirst issue where animals with an inventory can select a drink carried in their own inventory but cannot reach it, causing them to remain stuck while thirsty.
 
